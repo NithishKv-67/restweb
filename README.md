@@ -28,7 +28,8 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
-'''
+
+"""
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,11 +37,7 @@ Publish the website in the given URL.
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Little Lemon — Mediterranean Bistro</title>
   <style>
-    /* ==========================================================================
-       1. CUSTOM COLOR SCHEME & DESIGN TOKENS
-       Palette: Warm Cream (#FBF7F0), Deep Espresso (#2C1D15),
-       Soft Terracotta Peach (#F5E4D3), Burnt Terracotta Accent (#B84A27)
-       ========================================================================== */
+    
     :root {
       --bg-page: #FBF7F0;
       --bg-nav: #2C1D15;
@@ -56,7 +53,7 @@ Publish the website in the given URL.
       --radius-pill: 14px;
       --shadow-soft: 0 4px 12px rgba(44, 29, 21, 0.08);
     }
-
+'''
     /* ==========================================================================
        2. RESET & BASE TYPOGRAPHY (Pure CSS - Zero External Frameworks)
        ========================================================================== */
@@ -633,9 +630,7 @@ Publish the website in the given URL.
 <body>
 
   <div class="page-wrapper">
-    <!-- ======================================================================
-         HEADER WITH CUSTOM SVG LOGO & RESTAURANT TITLE
-         ====================================================================== -->
+
     <header class="site-header">
       <svg class="brand-logo-svg" viewBox="0 0 80 100" aria-label="Little Lemon Logo" role="img">
         <!-- Lemon Body -->
@@ -1062,13 +1057,9 @@ Publish the website in the given URL.
       <p class="footer-credit">
         Designed and Developed by <span>Nithish K V 26003181</span>
       </p>
-    </footer>
-  </div>
+    </footer></div>
 
-  <!-- ========================================================================
-       VANILLA JAVASCRIPT FOR PAGE NAVIGATION & RESERVATION FEEDBACK
-       ======================================================================== -->
-  <script>
+<script>
     document.addEventListener("DOMContentLoaded", function () {
       const navButtons = document.querySelectorAll(".nav-btn");
       const inlineLinks = document.querySelectorAll("[data-nav]");
@@ -1118,7 +1109,7 @@ Publish the website in the given URL.
 </body>
 </html>
 
-'''
+"""
 
 ## OUTPUT:
 
