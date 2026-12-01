@@ -1112,7 +1112,11 @@ Publish the website in the given URL.
 """
 
 ## OUTPUT:
-
 ![alt text](image.png)
+<img width="1917" height="850" alt="image" src="https://github.com/user-attachments/assets/c91ae70e-b0e0-4700-adcb-7dce2f22c6a1" />
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/8da97a8b-6770-4a40-9536-d108b47b74ec" />
+<img width="1917" height="917" alt="image" src="https://github.com/user-attachments/assets/4d71eec9-3d59-4956-a862-c463c26c3e63" />
+
+
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
