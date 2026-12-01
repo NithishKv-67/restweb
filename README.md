@@ -53,7 +53,7 @@ Publish the website in the given URL.
       --radius-pill: 14px;
       --shadow-soft: 0 4px 12px rgba(44, 29, 21, 0.08);
     }
-'''
+
     /* ==========================================================================
        2. RESET & BASE TYPOGRAPHY (Pure CSS - Zero External Frameworks)
        ========================================================================== */
@@ -628,7 +628,7 @@ Publish the website in the given URL.
   </style>
 </head>
 <body>
-
+  
   <div class="page-wrapper">
 
     <header class="site-header">
